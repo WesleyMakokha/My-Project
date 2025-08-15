@@ -1,0 +1,14 @@
+h1 {
+    color: chocolate;
+    text-align: center;
+    font-style: oblique;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 36px;
+    line-height: 1;
+}
+body {
+    background-color: cyan;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 20px;
+}
